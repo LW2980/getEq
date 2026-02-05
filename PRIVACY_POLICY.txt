@@ -1,0 +1,54 @@
+PRIVACY POLICY for getEq Chrome Extension
+
+Last Updated: January 2025
+
+1. DATA COLLECTION
+
+getEq does NOT collect, store, or transmit ANY user data. Period.
+
+Specifically, we do NOT collect:
+- Browsing history or URLs visited
+- Page content or text you read
+- Citations you preview
+- Personal information (name, email, location, etc.)
+- Usage statistics or analytics
+- Cookies or tracking identifiers
+
+2. HOW THE EXTENSION WORKS
+
+All processing happens locally in your browser:
+- Citation detection occurs on-device using pattern matching
+- Preview windows are generated dynamically from page content
+- No data leaves your computer
+- No network requests are made by the extension
+
+3. PERMISSIONS EXPLANATION
+
+• "activeTab": Required to detect citation links and display previews on the current page. This does NOT grant access to your browsing history.
+
+• "<all_urls>": Allows the extension to work on any academic website (arXiv, IEEE, etc.). This does NOT mean we access or collect data from all websites.
+
+4. THIRD-PARTY SERVICES
+
+getEq does NOT use:
+- Analytics services (Google Analytics, etc.)
+- Crash reporting tools
+- Advertising networks
+- External APIs or servers
+
+5. DATA STORAGE
+
+The extension does NOT store any data:
+- No local storage usage
+- No cookies set
+- No cache beyond browser defaults
+
+6. CHANGES TO THIS POLICY
+
+Any updates will be posted here and in the Chrome Web Store listing. Continued use constitutes acceptance of changes.
+
+7. CONTACT
+
+Questions? Email: wangli2980@gmail.com
+
+SUMMARY: getEq is 100% privacy-respecting. Zero data collection. Zero tracking. Zero compromises.
